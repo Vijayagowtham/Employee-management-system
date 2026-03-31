@@ -1,0 +1,5 @@
+{
+  "name": "Simple Employee Management System",
+  "description": "A simple Employee Management System with Login and SignUp where users can add, update, delete, search employees, and print employee details. Data is stored locally in your browser.",
+  "requestFramePermissions": []
+}
